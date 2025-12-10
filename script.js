@@ -65,3 +65,17 @@ function displayWeather({
         <p><strong>Влажность:</strong> ${humidity}%</p>
         <p><strong>Скорость ветра:</strong> ${speed} m/s</p>`;
 }
+const themeSwitch = document.getElementById("checkNativeSwitch");
+
+// Ascultăm schimbarea stării (on/off)
+themeSwitch.addEventListener("change", () => {
+  if (themeSwitch.checked) {
+    // Tema dark
+    document.body.className = "theme-dark";
+  } else {
+    // Tema light
+    document.body.className = "theme-light";
+  }
+});
+
+

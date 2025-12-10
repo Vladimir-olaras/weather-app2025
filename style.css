@@ -61,3 +61,54 @@ button:hover {
 .weather-icon {
   width: 120px;
 }
+#checkNativeSwitch {
+  accent-color: #0d6efd; /* schimbă culoarea butonului */
+}
+
+/* culoarea cind este inchis */
+.theme-light {
+  background: linear-gradient(135deg, #1c1d1e, #4682b4);
+  color: #fff;
+}
+
+.theme-dark {
+  background: linear-gradient(135deg, #30ad92, #a4bea8);
+  color: #eee;
+}
+.form-check.form-switch {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+/* Switch-ul custom */
+.form-check-input[type="checkbox"] {
+  width: 3em;
+  height: 1.5em;
+  background-color: #ccc;
+  border-radius: 1.5em;
+  position: relative;
+  appearance: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.form-check-input[type="checkbox"]::before {
+  content: "";
+  position: absolute;
+  width: 1.2em;
+  height: 1.2em;
+  border-radius: 50%;
+  background: white;
+  top: 0.15em;   /* bulina în interior */
+  left: 0.15em;
+  transition: transform 0.3s;
+}
+
+.form-check-input:checked {
+  background-color: #0d6efd;
+}
+
+.form-check-input:checked::before {
+  transform: translateX(1.5em);
+}

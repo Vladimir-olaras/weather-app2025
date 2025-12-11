@@ -24,6 +24,8 @@ h1 {
 }
 label {
     font-size: 16px;
+    cursor: default;
+    margin-top: 50px;
 }
 input, select {
     padding: 10px;
@@ -77,9 +79,20 @@ button:hover {
 }
 .form-check.form-switch {
   position: absolute;
-  top: 10px;
+  top: 15px;
   right: 10px;
+  display: flex;          /* 🔹 activează flexbox */
+  align-items: center;    /* 🔹 aliniază vertical input + label */
+  gap: 0.5em;             /* 🔹 spațiu între switch și text */
 }
+
+  .form-check-label {
+  margin: 0;
+  font-size: 0.9em; /* opțional, micșorează textul */
+}
+
+
+
 
 /* Switch-ul custom */
 .form-check-input[type="checkbox"] {
@@ -91,6 +104,8 @@ button:hover {
   appearance: none;
   cursor: pointer;
   transition: background-color 0.3s;
+
+
 }
 
 .form-check-input[type="checkbox"]::before {
